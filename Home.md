@@ -13,3 +13,4 @@
 * Move BioInnovate down a bit (done in latest.ai)
 * True North Device https://twitter.com/truenorthdevice/status/632255609652518913
 * Vivasure http://www.independent.ie/business/irish/new-vivasure-funding-brings-tally-to-18m-31438201.html
+* EIT Health (at the PorterShed)
